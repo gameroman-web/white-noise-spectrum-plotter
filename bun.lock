@@ -8,7 +8,7 @@
         "@astrojs/solid-js": "7.1.6",
         "@tailwindcss/vite": "4.3.5",
         "astro": "7.4.7",
-        "chart.js": "4.6.3",
+        "chart.js": "4.6.4",
         "fft.ts": "0.1.2",
         "solid-js": "1.9.21",
         "tailwindcss": "4.3.5",
@@ -426,7 +426,7 @@
 
     "character-entities-legacy": ["character-entities-legacy@3.0.0", "", {}, "sha512-RpPp0asT/6ufRm//AJVwpViZbGM/MkjQFxJccQRHmISF/22NBtsHqAWmL+/pmkPWoIUJdWyeVleTl1wydHATVQ=="],
 
-    "chart.js": ["chart.js@4.6.3", "", { "dependencies": { "@kurkle/color": "^0.6.6" } }, "sha512-KbF9XJ3USE/eqhh5yNJh5fNIu/yDtVabYaNk2SueG86wpmN4XPAp+EAiOsTMQWdvnhUEDfvqd3RJuM37cWEKXg=="],
+    "chart.js": ["chart.js@4.6.4", "", { "dependencies": { "@kurkle/color": "^0.6.6" } }, "sha512-gY/VvLgTTN1lLn3CPDjkaNp3SGj8rYbE0mQy3DAGJO4Gi8wyRz3045j8srUntjZpJCwErHBJ/bww1X9OGnZdAQ=="],
 
     "ci-info": ["ci-info@4.4.0", "", {}, "sha512-77PSwercCZU2Fc4sX94eF8k8Pxte6JAwL4/ICZLFjJLqegs7kCuAsqqj/70NQF6TvDpgFjkubQB2FW2ZZddvQg=="],
 
